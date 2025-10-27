@@ -9,4 +9,4 @@ We highly recommend reading the [Patagonia Algorithm Theoretical Basis Document 
 
 ## Collections and Codes
 
-* [Collection 1]()
+* [Collection 2]()
