@@ -10,3 +10,4 @@ We highly recommend reading the [Patagonia Algorithm Theoretical Basis Document 
 ## Collections and Codes
 
 * [Collection 2](./Collection%202/workflow)
+* [Collection 3](./Collection%203/workflow)
