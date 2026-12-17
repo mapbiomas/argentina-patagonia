@@ -5,7 +5,7 @@ Developed by the team of **MapBiomas Argentina**.
 
 This repository contains scripts for classifying and filtering the **Patagonia** region in Argentina.
 
-We highly recommend reading the [Patagonia Algorithm Theoretical Basis Document (ATBD)](https://drive.google.com/file/d/1xboeYD-Nx7Qe3oMBzKlcJnv3tIukCjdj/view?usp=drive_link). This document provides fundamental information about the classification methodology and each processing step.
+We highly recommend reading the [Patagonia Algorithm Theoretical Basis Document (ATBD), Collection 3](https://argentina.mapbiomas.org/wp-content/uploads/sites/8/2026/09/ATBD_Landcover_FoPlan-Patagonia_Col3.pdf). This document provides fundamental information about the classification methodology and each processing step.
 
 ## Collections and Codes
 

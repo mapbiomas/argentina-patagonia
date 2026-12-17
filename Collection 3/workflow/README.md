@@ -13,7 +13,7 @@ details. No processing logic was changed; only visualization/debug code
 (`Map.addLayer`, `print`, interactive UI panels) was removed and the code
 was reorganized into labeled sections.
 
-We highly recommend reading the [Patagonia Algorithm Theoretical Basis Document (ATBD)](https://drive.google.com/file/d/1xboeYD-Nx7Qe3oMBzKlcJnv3tIukCjdj/view?usp=drive_link)
+We highly recommend reading the [Patagonia Algorithm Theoretical Basis Document (ATBD), Collection 3](https://argentina.mapbiomas.org/wp-content/uploads/sites/8/2026/09/ATBD_Landcover_FoPlan-Patagonia_Col3.pdf)
 for the classification methodology. For the MapBiomas Argentina legend and
 class codes, see [argentina.mapbiomas.org/codigos-de-la-leyenda](https://argentina.mapbiomas.org/codigos-de-la-leyenda/).
 
